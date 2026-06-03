@@ -1,0 +1,21 @@
+name: StemSplit example
+
+on:
+  workflow_dispatch:
+
+jobs:
+  separate-stems:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: StemSplit/stemsplit-github-action@v0.1.0
+        id: stems
+        with:
+          api-key: ${{ secrets.STEMSPLIT_API_KEY }}
+          source-url: https://example.com/song.mp3
+          output-type: BOTH
+          quality: BEST
+          wait: "true"
+
+      - name: Show result
+        run: |
+          echo "Job ${{ steps.stems.outputs.job-id }} finished with status ${{ steps.stems.outputs.status }}"
