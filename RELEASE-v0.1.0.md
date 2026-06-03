@@ -1,3 +1,6 @@
+> **Marketplace summary (paste into short description if limited):**  
+> Official GitHub Action for [StemSplit](https://stemsplit.io) — AI stem separation and vocal removal from public audio URLs in CI/CD workflows. Isolate vocals, drums, bass, and more via the StemSplit API; optional wait-for-completion and credit balance check.
+
 ## Overview
 
 **Release date:** June 2026  

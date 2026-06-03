@@ -1,5 +1,5 @@
 name: StemSplit
-description: Create a StemSplit stem separation job from a public audio URL in GitHub Actions.
+description: Official StemSplit action — AI stem separation and vocal removal from public audio URLs in CI/CD (HTDemucs API).
 author: StemSplit
 
 branding:

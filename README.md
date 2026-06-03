@@ -1,6 +1,8 @@
 # StemSplit GitHub Action
 
-Run [StemSplit](https://stemsplit.io) stem separation from a public audio URL inside GitHub Actions workflows.
+Official GitHub Action for [StemSplit](https://stemsplit.io) — AI **stem separation** and **vocal removal** from public audio URLs in CI/CD workflows. Isolate vocals, drums, bass, piano, guitar, and other stems via the StemSplit API; optional wait-for-completion and credit balance check.
+
+Run stem separation from a public audio URL inside GitHub Actions workflows.
 
 - Homepage: https://stemsplit.io
 - Developer docs: https://stemsplit.io/developers/guides/github-actions
