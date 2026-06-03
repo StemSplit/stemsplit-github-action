@@ -170,6 +170,19 @@ When `wait` is `true` and the job completes, `result-json` includes presigned do
 
 ---
 
+## About StemSplit
+
+[StemSplit](https://stemsplit.io) is an AI audio platform for **stem separation**, **vocal removal**, and **instrumental / karaoke** workflows. Upload a song or pass a URL and get isolated **vocals**, **drums**, **bass**, **piano**, **guitar**, and **other** stems — powered by **HTDemucs** on GPU, with optional **Voice Cleaner** noise reduction (DeepFilterNet).
+
+Use StemSplit in the browser, via the **REST API**, or through official tools: **Node.js SDK** (`@stemsplit/sdk`), **Python SDK**, **CLI**, **MCP server**, **n8n** node, and this **GitHub Action** for CI/CD. New accounts include free credits; pay-as-you-go pricing with no subscription required.
+
+- Web app: https://stemsplit.io  
+- Developers: https://stemsplit.io/developers  
+- Vocal remover: https://stemsplit.io/vocal-remover  
+- Stem splitter: https://stemsplit.io/stem-splitter  
+
+---
+
 ## License
 
 MIT — see [LICENSE](https://github.com/StemSplit/stemsplit-github-action/blob/main/LICENSE).
